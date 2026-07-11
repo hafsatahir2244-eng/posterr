@@ -1,0 +1,6 @@
+{
+  "name": "Ad Poster Generator",
+  "description": "Upload a product image and generate a professional marketing advertisement poster using Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
